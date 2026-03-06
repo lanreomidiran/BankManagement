@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\BankManagement\bin\Debug\net10.0-windows\BankManagement.exe
+C:\Users\HP\source\repos\BankManagement\bin\Debug\net10.0-windows\BankManagement.deps.json
+C:\Users\HP\source\repos\BankManagement\bin\Debug\net10.0-windows\BankManagement.runtimeconfig.json
+C:\Users\HP\source\repos\BankManagement\bin\Debug\net10.0-windows\BankManagement.dll
+C:\Users\HP\source\repos\BankManagement\bin\Debug\net10.0-windows\BankManagement.pdb
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.Properties.Resources.resources
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.AssemblyInfo.cs
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.dll
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\refint\BankManagement.dll
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.pdb
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.genruntimeconfig.cache
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\ref\BankManagement.dll
+C:\Users\HP\source\repos\BankManagement\obj\Debug\net10.0-windows\BankManagement.textUsername.resources
