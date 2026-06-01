@@ -63,9 +63,49 @@ namespace BankManagement.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap alabaz_logo {
+            get {
+                object obj = ResourceManager.GetObject("alabaz logo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap bank_customer_1 {
             get {
                 object obj = ResourceManager.GetObject("bank customer 1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap CGJZ2106 {
+            get {
+                object obj = ResourceManager.GetObject("CGJZ2106", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap CPOX6693 {
+            get {
+                object obj = ResourceManager.GetObject("CPOX6693", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GHVR5711 {
+            get {
+                object obj = ResourceManager.GetObject("GHVR5711", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -35,8 +35,8 @@
             label3 = new Label();
             label2 = new Label();
             panel2 = new Panel();
-            label1 = new Label();
             panel3 = new Panel();
+            label1 = new Label();
             panel1.SuspendLayout();
             panel2.SuspendLayout();
             SuspendLayout();
@@ -60,7 +60,7 @@
             // 
             // btnLogin
             // 
-            btnLogin.BackColor = Color.DarkViolet;
+            btnLogin.BackColor = Color.Navy;
             btnLogin.Font = new Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLogin.Location = new Point(113, 156);
             btnLogin.Name = "btnLogin";
@@ -76,6 +76,7 @@
             txtPassword.Name = "txtPassword";
             txtPassword.Size = new Size(346, 34);
             txtPassword.TabIndex = 4;
+            txtPassword.TextChanged += txtPassword_TextChanged;
             // 
             // txtUsername
             // 
@@ -114,6 +115,13 @@
             panel2.Size = new Size(557, 39);
             panel2.TabIndex = 0;
             // 
+            // panel3
+            // 
+            panel3.Location = new Point(279, 14);
+            panel3.Name = "panel3";
+            panel3.Size = new Size(300, 150);
+            panel3.TabIndex = 0;
+            // 
             // label1
             // 
             label1.AutoSize = true;
@@ -124,13 +132,6 @@
             label1.Size = new Size(228, 40);
             label1.TabIndex = 0;
             label1.Text = "Admin Login";
-            // 
-            // panel3
-            // 
-            panel3.Location = new Point(279, 14);
-            panel3.Name = "panel3";
-            panel3.Size = new Size(300, 150);
-            panel3.TabIndex = 0;
             // 
             // textUsername
             // 
